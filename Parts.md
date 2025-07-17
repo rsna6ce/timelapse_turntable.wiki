@@ -8,7 +8,7 @@
 * Geluorui ACアダプター 24V 5A 電源アダプター DC24V 120W
     * https://amazon.co.jp/dp/B07XNQFSB2/
     * モータードライバの電源
-* ANYCUBIC PLAフィラメント 3Dプリンター用 造形材料 pla 高密度 高寸法精度 3dプリンター フィラメント 環境保護 純正材料 1.75mm 寸法精度±0.02mm 目詰まりなし 真空パッケージ DIY 家庭 学校 事務所等向け fdm 3dプリンター用 3dペン用 造形素材 1kg （ホワイト）
+* ANYCUBIC PLAフィラメント 3Dプリンター用 造形材料 pla 
     * https://amazon.co.jp/dp/B06XGXQGW4/
 * uxcell モーターブラケット モーター取り付けホルダー NEMA用 17ステッパーモーター 100x50 mm ブラック
     * https://www.amazon.co.jp/dp/B09XVHKT85

@@ -1,5 +1,25 @@
 # 操作方法
 
+## 電源投入/電源断
+* ACアダプタを接続する<br>
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/2a8915b3-7955-45e6-b460-aa2a7cbfdf17" /><br>
+* 本体に電源がないので、コンセントスイッチを利用する<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/9528eb8e-4168-4a1c-9d33-7b07364e0b28" /><br>
+* 電源投入するとラズパイが起動し、内部アプリの準備が整ったらメロディが鳴る
+* 使用後、電源断する場合は、コンセントスイッチを切る（ラズパイのシャットダウン処理不要）
 ## ブラウザアクセス
 * 短縮URL [raspi3bp.local](http://raspi3bp.local) へブラウザでアクセス
+* ブラウザの画面が表示される
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/2886bf6c-5424-4646-b2e7-7d2b6f3929c9" />
+* 運転パラメータ
+  * Angle (deg) : 片道の角度
+  * Time (HH:MM) : 片道の移動時間 時:分
+  * Move Count : 片道の移動回数 (例:2回＝1往復)
+  * Mute : ミュート、メロディをならさない<br>（運転中は運転開始時のMute設定が有効、途中で変えても反映されない）
+* 表示
+  * Start : 運転開始時刻
+  * Finish : 運転終了予定時刻
+  * Progress (angle) : 角度の進捗（片道）移動中の角度
+  * Progress (count) : 回数進捗（片道）移動が済んだ分の回数
+  * Status: STOPPED/RUNNING 停止中か運転中か
 

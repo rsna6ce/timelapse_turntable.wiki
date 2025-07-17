@@ -8,8 +8,8 @@
 * Geluorui ACアダプター 24V 5A 電源アダプター DC24V 120W
     * https://amazon.co.jp/dp/B07XNQFSB2/
     * モータードライバの電源
-* ANYCUBIC PLAフィラメント 3Dプリンター用 造形材料 pla 
-    * https://amazon.co.jp/dp/B06XGXQGW4/
+* ANYCUBIC PLAフィラメント 3Dプリンター用 造形材料 pla black
+    * https://www.amazon.co.jp/dp/B06XH9YJ8S/
 * uxcell モーターブラケット モーター取り付けホルダー NEMA用 17ステッパーモーター 100x50 mm ブラック
     * https://www.amazon.co.jp/dp/B09XVHKT85
 * PENGLIN ヒートシンク 小型 アルミニウム 熱伝導両面テープ 貼り付け済 熱暴走対策 電子機器の熱対策 heatsink 黒 (40mm×40mm×20mm（4個）)

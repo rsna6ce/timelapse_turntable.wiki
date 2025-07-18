@@ -10,7 +10,8 @@
 ## ブラウザアクセス
 * 短縮URL [raspi3bp.local](http://raspi3bp.local) へブラウザでアクセス
 * ブラウザの画面が表示される<br>
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/2886bf6c-5424-4646-b2e7-7d2b6f3929c9" /><br>
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/8c13c772-1e42-4d19-9f4b-fa1566613dda" /><br>
+
 * 運転パラメータ
     * Angle (deg) : 片道の角度
     * Time (HH:MM) : 片道の移動時間 時:分
@@ -19,6 +20,11 @@
 * 運転操作
     * Start : 運転パラメータで、運転開始する
     * Stop : 運転停止、運転終了時間前に中断する場合に使う<br>（ボタンを押さない場合は運転終了時間になったら自動的に停止する）
+    * Manual Move (Position adjustをクリックして開く)
+        * `<<` : 右回転（高速）
+        * `<` : 右回転（低速）
+        * `>>` : 左回転（高速）
+        * `>` : 左回転（低速）
 * 表示
     * Start : 運転開始時刻
     * Finish : 運転終了予定時刻

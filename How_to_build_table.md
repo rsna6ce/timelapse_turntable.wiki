@@ -24,7 +24,7 @@
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/dd65854d-8a08-466a-9bbf-cbd96754ac52" /><br><br>
 * 天板取り付け金具のネジの対角方向の寸法を測ると約525mmになっている（金具は出来るだけ円の外側に向けて真っ直ぐ取り付ける）<br>
 <img width="640"  alt="image" src="https://github.com/user-attachments/assets/c6396860-828c-4012-85e5-4733b896f3d8" /><br><br>
-* 付属の治具を使って、天板の外周から37.5mm内側にシャープペンなどで線をけがく
+* 付属の治具を使って、天板の外周から37.5mm内側にシャープペンなどで線をけがく<br>(必要に応じて治具のネジをゆるめてけがき線の寸法を調整する)
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/1b1e9a0f-d998-4967-b128-a5a2ff4e15c2" /><br><br>
 * 木ネジで取り付け金具を天板に取りける<br>（天板を裏返しに置いて、ターンテーブルも裏返しにしてその上に乗せ、けがき線を基準に中央合わせて下穴を開けてネジどめ）
 <img width="640"  alt="image" src="https://github.com/user-attachments/assets/f4c9b23a-ccd3-49a4-a6fb-fc5acfd1beee" /><br><br>

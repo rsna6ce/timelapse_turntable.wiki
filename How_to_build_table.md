@@ -2,30 +2,32 @@
 
 （工事中）
 
-* 足
-<img width="640"  alt="image" src="https://github.com/user-attachments/assets/7c9d20e2-25b8-46d2-8631-44ae2866148c" />
+## 足の取り付け(x4)
+
+* ネジを外す<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/ef73287e-5f00-429d-a4f7-d3ae5cd5b4dc" /><br><br>
+* 外したネジで、足のパーツを固定する（足のパーツとターンテーブルカーブを合わせる）<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/d1dc297e-2efc-470a-b8d6-c2f8d70e07b7" /><br><br>
 
 
-<img width="640"  alt="image" src="https://github.com/user-attachments/assets/b0762ed4-6a05-4194-aa14-9f61b43e0d02" />
+## モーターユニットの取り付け
 
-* モーターユニット
+* モーターユニットの(A)部分を取り付ける（M4ネジとワッシャーはネジ穴の筒の中に入っている）<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/bf6d6154-98f3-4863-82b0-fd856e13502b" /><br><br>
+* モーターユニットの(B)部分を取り付ける。<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/0c958a10-3965-415d-8145-3fb80c153653" /><br><br>
+* モーターユニットの取り付けネジは、M4の六角穴付ボルトなので、H2.5の長めの六角レンチが必要<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/ab06102b-888d-48f1-85b2-f6f7914a3520" /><br><br>
 
-<img width="640"  alt="image" src="https://github.com/user-attachments/assets/85e1731b-4a42-4b6a-a6e2-0b8a93db3747" />
-
-
-<img width="640"  alt="image" src="https://github.com/user-attachments/assets/0c958a10-3965-415d-8145-3fb80c153653" />
-
-
-<img width="640"  alt="image" src="https://github.com/user-attachments/assets/6fa5f8d4-3cc8-4ee4-8b1a-b1ae735a6294" />
-
-* 天板
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/dd65854d-8a08-466a-9bbf-cbd96754ac52" />
-
-<img width="640"  alt="image" src="https://github.com/user-attachments/assets/f4c9b23a-ccd3-49a4-a6fb-fc5acfd1beee" />
-
-<img width="640"  alt="image" src="https://github.com/user-attachments/assets/d3dc13fd-9941-4bd8-990a-ad2634cd7977" />
-
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/1b1e9a0f-d998-4967-b128-a5a2ff4e15c2" />
-
-
+## 天板の取り付け
+* ターンテーブルの取り付け寸法（天板は直径60cmの円盤の前提）<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/eb351470-7176-421d-bff5-fab0accd1a25" /><br><br>
+* ターンテーブルの上面の外側ネジを外して、天板取り付け金具の鉄板２枚重ねて、一番大きい穴にねじを通して取り付ける<br>
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/dd65854d-8a08-466a-9bbf-cbd96754ac52" /><br><br>
+* 天板取り付け金具のネジの対角方向の寸法を測ると約525mmになっている（金具は出来るだけ円の外側に向けて真っ直ぐ取り付ける）<br>
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/c6396860-828c-4012-85e5-4733b896f3d8" /><br><br>
+* 付属の治具を使って、天板の外周から37.5mm内側にシャープペンなどで線をけがく
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/1b1e9a0f-d998-4967-b128-a5a2ff4e15c2" /><br><br>
+* 木ネジで取り付け金具を天板に取りける（天板を裏返しに置いて、ターンテーブルも裏返しにしてその上に乗せ、けがき線を基準に中央合わせて下穴を開けてネジどめ）
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/f4c9b23a-ccd3-49a4-a6fb-fc5acfd1beee" /><br><br>
 

@@ -1,7 +1,5 @@
 # テーブルの組み立て
 
-（工事中）
-
 ## 足の取り付け(x4)
 
 * ネジを外す<br>
@@ -16,7 +14,7 @@
 <img width="640"  alt="image" src="https://github.com/user-attachments/assets/bf6d6154-98f3-4863-82b0-fd856e13502b" /><br><br>
 * モーターユニットの(B)部分を取り付ける。<br>
 <img width="640"  alt="image" src="https://github.com/user-attachments/assets/0c958a10-3965-415d-8145-3fb80c153653" /><br><br>
-* モーターユニットの取り付けネジは、M4の六角穴付ボルトなので、H2.5の長めの六角レンチが必要<br>
+* モーターユニットの取り付けネジは、M4の六角穴付ボルトなので、H2.5サイズの六角レンチが必要<br>
 <img width="640"  alt="image" src="https://github.com/user-attachments/assets/ab06102b-888d-48f1-85b2-f6f7914a3520" /><br><br>
 
 ## 天板の取り付け
@@ -28,6 +26,6 @@
 <img width="640"  alt="image" src="https://github.com/user-attachments/assets/c6396860-828c-4012-85e5-4733b896f3d8" /><br><br>
 * 付属の治具を使って、天板の外周から37.5mm内側にシャープペンなどで線をけがく
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/1b1e9a0f-d998-4967-b128-a5a2ff4e15c2" /><br><br>
-* 木ネジで取り付け金具を天板に取りける（天板を裏返しに置いて、ターンテーブルも裏返しにしてその上に乗せ、けがき線を基準に中央合わせて下穴を開けてネジどめ）
+* 木ネジで取り付け金具を天板に取りける<br>（天板を裏返しに置いて、ターンテーブルも裏返しにしてその上に乗せ、けがき線を基準に中央合わせて下穴を開けてネジどめ）
 <img width="640"  alt="image" src="https://github.com/user-attachments/assets/f4c9b23a-ccd3-49a4-a6fb-fc5acfd1beee" /><br><br>
 

@@ -13,7 +13,7 @@
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/8c13c772-1e42-4d19-9f4b-fa1566613dda" /><br>
 
 * 運転パラメータ
-    * Angle (deg) : 片道の角度
+    * Angle (deg) : 片道の角度(プラス角度:右回転, マイナス角度:左回転)
     * Time (HH:MM) : 片道の移動時間 時:分
     * Move Count : 片道の移動回数 (例:2回＝1往復)
     * Mute : ミュート、メロディをならさない<br>（運転中は運転開始時のMute設定が有効、途中で変えても反映されない）
